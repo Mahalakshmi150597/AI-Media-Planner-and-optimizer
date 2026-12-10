@@ -1,0 +1,280 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: 'MediaPilot N1 CH031 - isolated AWS staging stack, simulation-only'
+Parameters:
+  CognitoDomainPrefix:
+    Type: String
+    Description: 'Globally unique Cognito hosted UI prefix (choose before deployment).'
+    MinLength: 4
+  FrontendCallbackUrl:
+    Type: String
+    Description: 'Approved HTTPS URL for Cognito callback (CloudFront domain). Configure with your final frontend domain.'
+    AllowedPattern: 'https://.*'
+  BedrockModelId:
+    Type: String
+    Default: ''
+    Description: 'Optional approved Bedrock model ID / inference profile. Empty disables Bedrock.'
+  BedrockInferenceResourceArn:
+    Type: String
+    Default: ''
+    Description: 'Optional exact Bedrock model or inference profile ARN for scoped invoke permission.'
+Conditions:
+  EnableBedrock: !And
+    - !Not [!Equals [!Ref BedrockModelId, '']]
+    - !Not [!Equals [!Ref BedrockInferenceResourceArn, '']]
+Globals:
+  Function:
+    Runtime: python3.13
+    Timeout: 20
+    MemorySize: 512
+    Architectures: [arm64]
+    Tracing: Active
+Resources:
+  CampaignTable:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      SSESpecification: {SSEEnabled: true}
+      PointInTimeRecoverySpecification: {PointInTimeRecoveryEnabled: true}
+      AttributeDefinitions:
+        - {AttributeName: id, AttributeType: S}
+        - {AttributeName: workspace, AttributeType: S}
+      KeySchema:
+        - {AttributeName: id, KeyType: HASH}
+      GlobalSecondaryIndexes:
+        - IndexName: workspace-index
+          KeySchema:
+            - {AttributeName: workspace, KeyType: HASH}
+          Projection: {ProjectionType: ALL}
+  UserPool:
+    Type: AWS::Cognito::UserPool
+    Properties:
+      UserPoolName: !Sub 'mediapilot-staging-${AWS::StackName}'
+      AdminCreateUserConfig: {AllowAdminCreateUserOnly: true}
+      AutoVerifiedAttributes: [email]
+      Policies:
+        PasswordPolicy:
+          MinimumLength: 12
+          RequireUppercase: true
+          RequireLowercase: true
+          RequireNumbers: true
+          RequireSymbols: true
+  PlannerGroup:
+    Type: AWS::Cognito::UserPoolGroup
+    Properties: {GroupName: N1Planner, UserPoolId: !Ref UserPool}
+  ReviewerGroup:
+    Type: AWS::Cognito::UserPoolGroup
+    Properties: {GroupName: N1Reviewer, UserPoolId: !Ref UserPool}
+  AuditorGroup:
+    Type: AWS::Cognito::UserPoolGroup
+    Properties: {GroupName: N1Auditor, UserPoolId: !Ref UserPool}
+  AdminGroup:
+    Type: AWS::Cognito::UserPoolGroup
+    Properties: {GroupName: N1Admin, UserPoolId: !Ref UserPool}
+  CampaignManagerGroup:
+    Type: AWS::Cognito::UserPoolGroup
+    Properties: {GroupName: N1CampaignManager, UserPoolId: !Ref UserPool}
+  MediaDirectorGroup:
+    Type: AWS::Cognito::UserPoolGroup
+    Properties: {GroupName: N1MediaDirector, UserPoolId: !Ref UserPool}
+  ClientLeadGroup:
+    Type: AWS::Cognito::UserPoolGroup
+    Properties: {GroupName: N1ClientLead, UserPoolId: !Ref UserPool}
+  AdOpsLeadGroup:
+    Type: AWS::Cognito::UserPoolGroup
+    Properties: {GroupName: N1AdOpsLead, UserPoolId: !Ref UserPool}
+  UserPoolClient:
+    Type: AWS::Cognito::UserPoolClient
+    Properties:
+      UserPoolId: !Ref UserPool
+      GenerateSecret: false
+      ExplicitAuthFlows: [ALLOW_REFRESH_TOKEN_AUTH]
+      AllowedOAuthFlowsUserPoolClient: true
+      AllowedOAuthFlows: [code]
+      AllowedOAuthScopes: [openid, email, profile]
+      SupportedIdentityProviders: [COGNITO]
+      CallbackURLs: [!Ref FrontendCallbackUrl]
+      LogoutURLs: [!Ref FrontendCallbackUrl]
+      PreventUserExistenceErrors: ENABLED
+      EnableTokenRevocation: true
+  HostedDomain:
+    Type: AWS::Cognito::UserPoolDomain
+    Properties:
+      Domain: !Ref CognitoDomainPrefix
+      UserPoolId: !Ref UserPool
+  MediaHttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      StageName: prod
+      Auth:
+        DefaultAuthorizer: CognitoJWT
+        Authorizers:
+          CognitoJWT:
+            IdentitySource: '$request.header.Authorization'
+            JwtConfiguration:
+              issuer: !Sub 'https://cognito-idp.${AWS::Region}.amazonaws.com/${UserPool}'
+              audience: [!Ref UserPoolClient]
+      DefaultRouteSettings:
+        ThrottlingBurstLimit: 20
+        ThrottlingRateLimit: 10
+  MediaApiFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: ../dist/lambda
+      Handler: backend.api.handler
+      Environment:
+        Variables:
+          APP_MODE: aws
+          DYNAMO_TABLE: !Ref CampaignTable
+          BEDROCK_MODEL_ID: !If [EnableBedrock, !Ref BedrockModelId, '']
+      Policies:
+        - Version: '2012-10-17'
+          Statement:
+            - Effect: Allow
+              Action: [dynamodb:GetItem, dynamodb:PutItem, dynamodb:UpdateItem, dynamodb:Query]
+              Resource:
+                - !GetAtt CampaignTable.Arn
+                - !Sub '${CampaignTable.Arn}/index/workspace-index'
+            - !If
+              - EnableBedrock
+              - Effect: Allow
+                Action: [bedrock:InvokeModel]
+                Resource: !Ref BedrockInferenceResourceArn
+              - !Ref AWS::NoValue
+      Events:
+        CatchAllApi:
+          Type: HttpApi
+          Properties:
+            ApiId: !Ref MediaHttpApi
+            Path: /api/{proxy+}
+            Method: ANY
+  FrontendBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault: {SSEAlgorithm: AES256}
+      OwnershipControls:
+        Rules:
+          - ObjectOwnership: BucketOwnerEnforced
+  OriginAccess:
+    Type: AWS::CloudFront::OriginAccessControl
+    Properties:
+      OriginAccessControlConfig:
+        Name: !Sub '${AWS::StackName}-oac'
+        Description: 'Private SPA origin'
+        OriginAccessControlOriginType: s3
+        SigningBehavior: always
+        SigningProtocol: sigv4
+  CacheDisabled:
+    Type: AWS::CloudFront::CachePolicy
+    Properties:
+      CachePolicyConfig:
+        Name: !Sub '${AWS::StackName}-disabled-cache'
+        DefaultTTL: 0
+        MinTTL: 0
+        MaxTTL: 0
+        ParametersInCacheKeyAndForwardedToOrigin:
+          CookiesConfig: {CookieBehavior: none}
+          HeadersConfig: {HeaderBehavior: none}
+          QueryStringsConfig: {QueryStringBehavior: none}
+          EnableAcceptEncodingBrotli: false
+          EnableAcceptEncodingGzip: false
+  ForwardAuthAndQuery:
+    Type: AWS::CloudFront::OriginRequestPolicy
+    Properties:
+      OriginRequestPolicyConfig:
+        Name: !Sub '${AWS::StackName}-api-forward'
+        CookiesConfig: {CookieBehavior: none}
+        HeadersConfig:
+          HeaderBehavior: whitelist
+          Headers: [Authorization, Content-Type]
+        QueryStringsConfig: {QueryStringBehavior: all}
+  SecurityResponseHeaders:
+    Type: AWS::CloudFront::ResponseHeadersPolicy
+    Properties:
+      ResponseHeadersPolicyConfig:
+        Name: !Sub '${AWS::StackName}-browser-security'
+        SecurityHeadersConfig:
+          ContentSecurityPolicy:
+            ContentSecurityPolicy: !Sub "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'self' https://${CognitoDomainPrefix}.auth.${AWS::Region}.amazoncognito.com; frame-ancestors 'none'; object-src 'none'; base-uri 'self'"
+            Override: true
+          ContentTypeOptions: {Override: true}
+          FrameOptions: {FrameOption: DENY, Override: true}
+          ReferrerPolicy: {ReferrerPolicy: no-referrer, Override: true}
+          StrictTransportSecurity: {AccessControlMaxAgeSec: 31536000, IncludeSubdomains: true, Override: true}
+  FrontendDistribution:
+    Type: AWS::CloudFront::Distribution
+    Properties:
+      DistributionConfig:
+        Enabled: true
+        DefaultRootObject: index.html
+        HttpVersion: http2
+        PriceClass: PriceClass_100
+        Origins:
+          - Id: private-spa
+            DomainName: !GetAtt FrontendBucket.RegionalDomainName
+            OriginAccessControlId: !Ref OriginAccess
+            S3OriginConfig: {OriginAccessIdentity: ''}
+          - Id: authorized-api
+            DomainName: !Sub '${MediaHttpApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}'
+            OriginPath: /prod
+            CustomOriginConfig:
+              OriginProtocolPolicy: https-only
+              OriginSSLProtocols: [TLSv1.2]
+        DefaultCacheBehavior:
+          TargetOriginId: private-spa
+          ViewerProtocolPolicy: redirect-to-https
+          AllowedMethods: [GET, HEAD]
+          CachedMethods: [GET, HEAD]
+          CachePolicyId: !Ref CacheDisabled
+          ResponseHeadersPolicyId: !Ref SecurityResponseHeaders
+        CacheBehaviors:
+          - PathPattern: /api/*
+            TargetOriginId: authorized-api
+            ViewerProtocolPolicy: redirect-to-https
+            AllowedMethods: [GET, HEAD, OPTIONS, PUT, POST, PATCH, DELETE]
+            CachedMethods: [GET, HEAD]
+            CachePolicyId: !Ref CacheDisabled
+            OriginRequestPolicyId: !Ref ForwardAuthAndQuery
+            ResponseHeadersPolicyId: !Ref SecurityResponseHeaders
+        ViewerCertificate: {CloudFrontDefaultCertificate: true}
+  PrivateSPAReadPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref FrontendBucket
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Sid: AllowCloudFrontServicePrincipalReadOnly
+            Effect: Allow
+            Principal: {Service: cloudfront.amazonaws.com}
+            Action: [s3:GetObject]
+            Resource: !Sub '${FrontendBucket.Arn}/*'
+            Condition:
+              StringEquals:
+                AWS:SourceArn: !Sub 'arn:${AWS::Partition}:cloudfront::${AWS::AccountId}:distribution/${FrontendDistribution}'
+Outputs:
+  SiteUrl:
+    Value: !Sub 'https://${FrontendDistribution.DomainName}/'
+  FrontendBucketName:
+    Value: !Ref FrontendBucket
+  CloudFrontDistributionId:
+    Value: !Ref FrontendDistribution
+  ApiUrl:
+    Value: !Sub 'https://${MediaHttpApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}/prod'
+  UserPoolId:
+    Value: !Ref UserPool
+  CognitoAppClientId:
+    Value: !Ref UserPoolClient
+  CognitoHostedDomain:
+    Value: !Sub 'https://${CognitoDomainPrefix}.auth.${AWS::Region}.amazoncognito.com'
+  DataTableName:
+    Value: !Ref CampaignTable

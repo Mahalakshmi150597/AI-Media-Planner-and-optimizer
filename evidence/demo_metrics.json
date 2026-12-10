@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "budget_cents": 10000000,
+  "planned_total_cents": 10000000,
+  "fair_share_projected_conversions": 6808,
+  "recommended_projected_conversions": 9244,
+  "observed_replay_spend_cents": 2874629,
+  "flagged_channels": [
+    "ctv",
+    "social"
+  ],
+  "performance_rows": 40,
+  "optimization_locks_prior_spend": true
+}

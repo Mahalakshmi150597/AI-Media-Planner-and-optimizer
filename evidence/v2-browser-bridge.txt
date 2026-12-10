@@ -1,0 +1,2 @@
+UI BRIDGE SMOKE PASSED: 30 campaigns, DS14, replay, diagnosis, reviewer approval, persistent audit, no JS errors.
+LIMIT: Chromium used bridged in-process FastAPI TestClient, not real HTTP navigation/AWS.

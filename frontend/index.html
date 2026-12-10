@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta name="theme-color" content="#111c32"/>
+  <title>MediaPilot — NXT24 Media Intelligence</title>
+  <meta name="description" content="Evidence-led media mix planning, performance reviews and human-approved optimization."/>
+  <link rel="stylesheet" href="/assets/styles.css"/>
+</head>
+<body>
+<div class="app-shell" id="appShell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><span class="brand-mark"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M4 21V7l9.5 10L24 6v15" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><div class="brand-name">MediaPilot<span class="brand-dot">.</span></div><div class="brand-sub">NXT24 INTELLIGENCE</div></div></div>
+    <div class="sidebar-divider"></div>
+    <div class="nav-caption">WORKSPACE</div>
+    <nav class="side-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-view="overview"><span class="nav-icon">◫</span><span>Overview</span></button>
+      <button class="nav-item" data-view="planning"><span class="nav-icon">◈</span><span>Media planning</span></button>
+      <button class="nav-item" data-view="performance"><span class="nav-icon">⌁</span><span>Performance</span></button>
+      <button class="nav-item" data-view="optimization"><span class="nav-icon">⇄</span><span>Optimization</span><span class="nav-count" id="pendingCount">0</span></button>
+      <button class="nav-item" data-view="audit"><span class="nav-icon">▤</span><span>Audit trail</span></button>
+    </nav>
+    <a href="/dv360.html" class="nav-item" style="display:flex;text-decoration:none;margin-top:10px;border:1px solid #446778;color:#c4fbf0"><span class="nav-icon">◉</span><span>DV360 Flight Intelligence</span><span class="nav-count">NEW</span></a><div class="nav-caption nav-caption-later">YOUR CAMPAIGNS</div>
+    <div class="campaign-side-list" id="campaignSideList"><div class="mini-loading">Loading campaigns…</div></div>
+    <button class="side-add" id="newCampaignSide"><span>＋</span> New campaign</button>
+    <div class="sidebar-bottom">
+      <div class="sidebar-info"><div class="info-symbol">✦</div><div><b>Built for NXT24</b><span>Challenge N1 · CH031</span></div></div>
+      <div class="sidebar-user"><div class="avatar">MP</div><div class="sidebar-user-text"><b id="sidebarRole">Not signed in</b><span id="sidebarMode">Protected workspace</span></div><button class="icon-btn switch-role" id="switchRole" title="Switch demo persona" aria-label="Switch role">⇄</button></div>
+    </div>
+  </aside>
+  <main class="main-area" id="mainArea">
+    <div class="topbar"><button class="icon-btn menu-toggle" id="mobileMenu" aria-label="Toggle navigation">☰</button><div class="crumbs">WORKSPACE <span>/</span> <strong id="crumbPage">Overview</strong></div><div class="top-actions"><span class="demo-pill"><span class="live-dot"></span> SYNTHETIC DEMO DATA</span><button class="top-help" id="helpBtn" title="About this prototype">?</button><div class="top-avatar" id="topAvatar">MP</div></div></div>
+    <div id="mainContent" class="content"><div class="page-skeleton"><div class="skeleton" style="height:130px"></div><div class="skeleton" style="height:260px;margin-top:20px"></div></div></div>
+    <footer class="footer">NXT24 2026 · CH031 <span>•</span> Human oversight required <span>•</span> No live platform changes</footer>
+  </main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div class="overlay hidden" id="roleOverlay" role="dialog" aria-modal="true" aria-labelledby="roleTitle">
+  <div class="role-modal"><div class="modal-logo"><span class="brand-mark"><svg viewBox="0 0 28 28"><path d="M4 21V7l9.5 10L24 6v15" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span> MEDIAPILOT</div>
+    <div class="modal-eyebrow">NXT24 / CH031 WORKSPACE</div><h2 id="roleTitle">Make every media decision count.</h2><p>An evidence-led media strategy workspace. Select a demo role to explore the complete planning-to-approval workflow.</p>
+    <div class="role-options"><button class="role-option" data-role="planner"><span class="role-glyph">◈</span><span><b>Enter as Planner</b><small>Create plans, import results, propose optimizations</small></span><span class="role-arrow">→</span></button><button class="role-option" data-role="reviewer"><span class="role-glyph reviewer">✓</span><span><b>Enter as Reviewer</b><small>Inspect evidence and approve or reject drafts</small></span><span class="role-arrow">→</span></button><button class="role-option" data-role="auditor"><span class="role-glyph auditor">▤</span><span><b>Enter as Auditor</b><small>Read-only access to plans and decision history</small></span><span class="role-arrow">→</span></button></div>
+    <div class="modal-note">LOCAL DEMO ONLY · Generated data is synthetic. No real media spends or changes occur.</div>
+  </div>
+</div>
+<div class="overlay hidden" id="briefOverlay" role="dialog" aria-modal="true" aria-labelledby="briefTitle"><div class="form-modal"><div class="modal-header"><div><div class="eyebrow">NEW CAMPAIGN</div><h2 id="briefTitle">Set up your media brief</h2><p>Every recommendation starts with an approved set of assumptions and constraints.</p></div><button class="icon-btn large" id="closeBrief" aria-label="Close dialog">✕</button></div>
+<form id="briefForm"><div class="form-scroll">
+  <div class="form-grid"><label>Campaign name<input name="name" value="Spring Product Launch" required minlength="3" maxlength="90"/></label><label>Client / brand<input name="client" value="Northstar Outdoor · DEMO" required minlength="2"/></label><label>Market<input name="market" value="United States" required/></label><label>Audience<input name="audience" value="Adults 25–44" required/></label><label>Primary objective<select name="objective"><option value="conversions">Conversions</option><option value="reach">Reach</option><option value="traffic">Traffic</option></select></label><label>Budget (USD)<input name="budget" type="number" min="1" max="50000000" step="0.01" value="100000" required/></label><label>Start date<input name="start_date" type="date" value="2026-12-01" required/></label><label>End date<input name="end_date" type="date" value="2026-12-28" required/></label></div>
+  <div class="form-section-heading"><h3>Channel allocation guardrails</h3><p>Each eligible channel must satisfy its minimum and maximum share. The system rejects infeasible constraints.</p></div>
+  <div class="constraint-head"><span>Channel</span><span>Min %</span><span>Max %</span><span>Eligible</span></div><div id="constraintFields"></div><div class="form-hint">Maximum shares must total at least 100% and minimums may not exceed 100%. Excluded channels must have both limits at 0%.</div>
+  <label class="notes-field">Additional brief / assumptions<textarea name="notes" rows="3" placeholder="E.g., prioritize conversion efficiency; no modifications to booked placements"></textarea></label>
+</div><div class="form-actions"><button type="button" class="btn btn-quiet" id="cancelBrief">Cancel</button><button type="submit" class="btn btn-primary" id="submitBrief">Create campaign & generate plan <span>→</span></button></div></form>
+</div></div>
+<script src="/assets/app.js" defer></script>
+</body></html>

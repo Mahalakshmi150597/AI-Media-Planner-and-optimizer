@@ -1,0 +1,44 @@
+{
+  "name": "Winter Launch 2026",
+  "client": "Northstar Outdoor \u00b7 DEMO",
+  "market": "United States",
+  "objective": "conversions",
+  "audience": "Adults 25\u201344, active lifestyles",
+  "currency": "USD",
+  "budget_cents": 10000000,
+  "start_date": "2026-12-01",
+  "end_date": "2026-12-28",
+  "constraints": [
+    {
+      "channel": "search",
+      "eligible": true,
+      "min_pct": 20,
+      "max_pct": 42
+    },
+    {
+      "channel": "social",
+      "eligible": true,
+      "min_pct": 16,
+      "max_pct": 35
+    },
+    {
+      "channel": "ctv",
+      "eligible": true,
+      "min_pct": 12,
+      "max_pct": 28
+    },
+    {
+      "channel": "display",
+      "eligible": true,
+      "min_pct": 5,
+      "max_pct": 22
+    },
+    {
+      "channel": "audio",
+      "eligible": true,
+      "min_pct": 0,
+      "max_pct": 15
+    }
+  ],
+  "notice": "SYNTHETIC DEMO \u2014 all assumptions and data are invented for testing."
+}

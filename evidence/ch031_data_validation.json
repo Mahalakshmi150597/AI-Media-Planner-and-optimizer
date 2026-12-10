@@ -1,0 +1,3812 @@
+[
+  {
+    "dataset_id": "DS01",
+    "currency": "USD",
+    "signed_budget": "235300.0",
+    "source_rows": {
+      "Standard": 40,
+      "Creative": 70,
+      "Inventory": 190,
+      "Device": 150,
+      "Geography": 280,
+      "Demographics": 840,
+      "TimeOfDay": 480,
+      "Video": 30,
+      "Reach": 40,
+      "Floodlight": 80,
+      "Verification": 40,
+      "Changes": 4
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "235300.0 USD vs 235300 USD"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "235300.0 USD vs 235300 USD"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "40 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "40 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "USD original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "40 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 USD"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "40 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 USD"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "40 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 USD"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "40 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 USD"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "40 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 USD"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "40 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS02",
+    "currency": "GBP",
+    "signed_budget": "65800.0",
+    "source_rows": {
+      "Standard": 80,
+      "Creative": 160,
+      "Inventory": 460,
+      "Device": 400,
+      "Geography": 560,
+      "Demographics": 1680,
+      "TimeOfDay": 960,
+      "Video": 20,
+      "Reach": 80,
+      "Floodlight": 240,
+      "Verification": 80,
+      "Changes": 4
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "65800.0 GBP vs 65800 GBP"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "65800.0 GBP vs 65800 GBP"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "GBP original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 GBP"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 GBP"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 GBP"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 GBP"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 GBP"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS03",
+    "currency": "JPY",
+    "signed_budget": "18400000.0",
+    "source_rows": {
+      "Standard": 80,
+      "Creative": 160,
+      "Inventory": 460,
+      "Device": 380,
+      "Geography": 560,
+      "Demographics": 1680,
+      "TimeOfDay": 960,
+      "Video": 40,
+      "Reach": 80,
+      "Floodlight": 160,
+      "Verification": 80,
+      "Changes": 4
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "18400000.0 JPY vs 18400000 JPY"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "18400000.0 JPY vs 18400000 JPY"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "JPY original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 JPY"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 JPY"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 JPY"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 JPY"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 JPY"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS04",
+    "currency": "INR",
+    "signed_budget": "2666000.0",
+    "source_rows": {
+      "Standard": 30,
+      "Creative": 70,
+      "Inventory": 210,
+      "Device": 150,
+      "Geography": 210,
+      "Demographics": 630,
+      "TimeOfDay": 480,
+      "Video": 0,
+      "Reach": 30,
+      "Floodlight": 90,
+      "Verification": 30,
+      "Changes": 6
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "2666000.0 INR vs 2666000 INR"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "2666000.0 INR vs 2666000 INR"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "3 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "30 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "30 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "INR original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 INR"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 INR"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 INR"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 INR"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 INR"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS05",
+    "currency": "AUD",
+    "signed_budget": "186900.0",
+    "source_rows": {
+      "Standard": 120,
+      "Creative": 234,
+      "Inventory": 676,
+      "Device": 590,
+      "Geography": 708,
+      "Demographics": 2478,
+      "TimeOfDay": 1440,
+      "Video": 30,
+      "Reach": 120,
+      "Floodlight": 360,
+      "Verification": 120,
+      "Changes": 6
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "186900.0 AUD vs 186900 AUD"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "186900.0 AUD vs 186900 AUD"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "120 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "120 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "AUD original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": false,
+        "severity": "warning",
+        "detail": "118 report keys; 2 mismatch(es); revenue rounding tolerance 0.02% or 0.10 AUD"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": false,
+        "severity": "warning",
+        "detail": "118 report keys; 2 mismatch(es); revenue rounding tolerance 0.02% or 0.10 AUD"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": false,
+        "severity": "warning",
+        "detail": "118 report keys; 2 mismatch(es); revenue rounding tolerance 0.02% or 0.10 AUD"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": false,
+        "severity": "warning",
+        "detail": "118 report keys; 2 mismatch(es); revenue rounding tolerance 0.02% or 0.10 AUD"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": false,
+        "severity": "warning",
+        "detail": "118 report keys; 2 mismatch(es); revenue rounding tolerance 0.02% or 0.10 AUD"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 5,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS06",
+    "currency": "EUR",
+    "signed_budget": "162600.0",
+    "source_rows": {
+      "Standard": 80,
+      "Creative": 160,
+      "Inventory": 460,
+      "Device": 400,
+      "Geography": 480,
+      "Demographics": 1680,
+      "TimeOfDay": 960,
+      "Video": 20,
+      "Reach": 80,
+      "Floodlight": 240,
+      "Verification": 80,
+      "Changes": 4
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "162600.0 EUR vs 162600 EUR"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "162600.0 EUR vs 162600 EUR"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "EUR original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS07",
+    "currency": "EUR",
+    "signed_budget": "112600.0",
+    "source_rows": {
+      "Standard": 80,
+      "Creative": 160,
+      "Inventory": 466,
+      "Device": 400,
+      "Geography": 480,
+      "Demographics": 1680,
+      "TimeOfDay": 960,
+      "Video": 20,
+      "Reach": 80,
+      "Floodlight": 240,
+      "Verification": 80,
+      "Changes": 6
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "112600.0 EUR vs 112600 EUR"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "112600.0 EUR vs 112600 EUR"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "EUR original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS08",
+    "currency": "SGD",
+    "signed_budget": "152300.0",
+    "source_rows": {
+      "Standard": 30,
+      "Creative": 70,
+      "Inventory": 167,
+      "Device": 140,
+      "Geography": 150,
+      "Demographics": 630,
+      "TimeOfDay": 480,
+      "Video": 10,
+      "Reach": 30,
+      "Floodlight": 60,
+      "Verification": 30,
+      "Changes": 5
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "152300.0 SGD vs 152300 SGD"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "152300.0 SGD vs 152300 SGD"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "3 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "30 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "30 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "SGD original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 SGD"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 SGD"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 SGD"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 SGD"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 SGD"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS09",
+    "currency": "CAD",
+    "signed_budget": "335700.0",
+    "source_rows": {
+      "Standard": 124,
+      "Creative": 248,
+      "Inventory": 713,
+      "Device": 620,
+      "Geography": 744,
+      "Demographics": 2604,
+      "TimeOfDay": 1488,
+      "Video": 31,
+      "Reach": 124,
+      "Floodlight": 372,
+      "Verification": 124,
+      "Changes": 5
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "335700.0 CAD vs 335700 CAD"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "335700.0 CAD vs 335700 CAD"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "124 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "124 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "CAD original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "124 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 CAD"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "124 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 CAD"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "124 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 CAD"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "124 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 CAD"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "124 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 CAD"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "124 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS10",
+    "currency": "BRL",
+    "signed_budget": "301200.0",
+    "source_rows": {
+      "Standard": 60,
+      "Creative": 80,
+      "Inventory": 240,
+      "Device": 200,
+      "Geography": 360,
+      "Demographics": 1260,
+      "TimeOfDay": 960,
+      "Video": 60,
+      "Reach": 60,
+      "Floodlight": 120,
+      "Verification": 60,
+      "Changes": 4
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "301200.0 BRL vs 301200 BRL"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "301200.0 BRL vs 301200 BRL"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "3 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "60 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "60 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "BRL original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 BRL"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 BRL"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 BRL"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 BRL"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 BRL"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS11",
+    "currency": "USD",
+    "signed_budget": "198800.0",
+    "source_rows": {
+      "Standard": 80,
+      "Creative": 160,
+      "Inventory": 460,
+      "Device": 400,
+      "Geography": 560,
+      "Demographics": 1680,
+      "TimeOfDay": 960,
+      "Video": 20,
+      "Reach": 80,
+      "Floodlight": 240,
+      "Verification": 80,
+      "Changes": 5
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "198800.0 USD vs 198800 USD"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "198800.0 USD vs 198800 USD"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "USD original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 USD"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 USD"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 USD"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 USD"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 USD"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS12",
+    "currency": "GBP",
+    "signed_budget": "167700.0",
+    "source_rows": {
+      "Standard": 60,
+      "Creative": 140,
+      "Inventory": 420,
+      "Device": 300,
+      "Geography": 420,
+      "Demographics": 1260,
+      "TimeOfDay": 960,
+      "Video": 0,
+      "Reach": 60,
+      "Floodlight": 180,
+      "Verification": 60,
+      "Changes": 5
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "167700.0 GBP vs 167700 GBP"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "167700.0 GBP vs 167700 GBP"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "3 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "60 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "60 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "GBP original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 GBP"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 GBP"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 GBP"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 GBP"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 GBP"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS13",
+    "currency": "JPY",
+    "signed_budget": "23400000.0",
+    "source_rows": {
+      "Standard": 120,
+      "Creative": 207,
+      "Inventory": 563,
+      "Device": 445,
+      "Geography": 833,
+      "Demographics": 2499,
+      "TimeOfDay": 1440,
+      "Video": 90,
+      "Reach": 120,
+      "Floodlight": 240,
+      "Verification": 120,
+      "Changes": 4
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "23400000.0 JPY vs 23400000 JPY"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "23400000.0 JPY vs 23400000 JPY"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "120 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "120 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "JPY original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": false,
+        "severity": "warning",
+        "detail": "119 report keys; 1 mismatch(es); revenue rounding tolerance 0.02% or 0.10 JPY"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": false,
+        "severity": "warning",
+        "detail": "119 report keys; 1 mismatch(es); revenue rounding tolerance 0.02% or 0.10 JPY"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": false,
+        "severity": "warning",
+        "detail": "119 report keys; 1 mismatch(es); revenue rounding tolerance 0.02% or 0.10 JPY"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": false,
+        "severity": "warning",
+        "detail": "119 report keys; 1 mismatch(es); revenue rounding tolerance 0.02% or 0.10 JPY"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": false,
+        "severity": "warning",
+        "detail": "119 report keys; 1 mismatch(es); revenue rounding tolerance 0.02% or 0.10 JPY"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 5,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS14",
+    "currency": "INR",
+    "signed_budget": "4590000.0",
+    "source_rows": {
+      "Standard": 30,
+      "Creative": 75,
+      "Inventory": 160,
+      "Device": 140,
+      "Geography": 210,
+      "Demographics": 630,
+      "TimeOfDay": 480,
+      "Video": 10,
+      "Reach": 30,
+      "Floodlight": 60,
+      "Verification": 30,
+      "Changes": 6
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4590000.0 INR vs 4590000 INR"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4590000.0 INR vs 4590000 INR"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "3 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "30 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "30 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "INR original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 INR"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 INR"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 INR"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 INR"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 INR"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS15",
+    "currency": "AUD",
+    "signed_budget": "384300.0",
+    "source_rows": {
+      "Standard": 80,
+      "Creative": 160,
+      "Inventory": 460,
+      "Device": 380,
+      "Geography": 480,
+      "Demographics": 1680,
+      "TimeOfDay": 960,
+      "Video": 40,
+      "Reach": 80,
+      "Floodlight": 160,
+      "Verification": 80,
+      "Changes": 4
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "384300.0 AUD vs 384300 AUD"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "384300.0 AUD vs 384300 AUD"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "AUD original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 AUD"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 AUD"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 AUD"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 AUD"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 AUD"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS16",
+    "currency": "EUR",
+    "signed_budget": "97700.0",
+    "source_rows": {
+      "Standard": 60,
+      "Creative": 140,
+      "Inventory": 420,
+      "Device": 300,
+      "Geography": 360,
+      "Demographics": 1260,
+      "TimeOfDay": 960,
+      "Video": 0,
+      "Reach": 60,
+      "Floodlight": 180,
+      "Verification": 60,
+      "Changes": 6
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "97700.0 EUR vs 97700 EUR"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "97700.0 EUR vs 97700 EUR"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "3 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "60 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "60 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "EUR original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS17",
+    "currency": "EUR",
+    "signed_budget": "192700.0",
+    "source_rows": {
+      "Standard": 80,
+      "Creative": 140,
+      "Inventory": 380,
+      "Device": 300,
+      "Geography": 480,
+      "Demographics": 1680,
+      "TimeOfDay": 960,
+      "Video": 60,
+      "Reach": 80,
+      "Floodlight": 160,
+      "Verification": 80,
+      "Changes": 6
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "192700.0 EUR vs 192700 EUR"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "192700.0 EUR vs 192700 EUR"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "EUR original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS18",
+    "currency": "SGD",
+    "signed_budget": "180200.0",
+    "source_rows": {
+      "Standard": 60,
+      "Creative": 140,
+      "Inventory": 320,
+      "Device": 280,
+      "Geography": 300,
+      "Demographics": 1260,
+      "TimeOfDay": 960,
+      "Video": 20,
+      "Reach": 60,
+      "Floodlight": 120,
+      "Verification": 60,
+      "Changes": 4
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "180200.0 SGD vs 180200 SGD"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "180200.0 SGD vs 180200 SGD"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "3 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "60 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "60 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "SGD original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 SGD"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 SGD"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 SGD"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 SGD"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 SGD"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS19",
+    "currency": "CAD",
+    "signed_budget": "360200.0",
+    "source_rows": {
+      "Standard": 80,
+      "Creative": 166,
+      "Inventory": 460,
+      "Device": 400,
+      "Geography": 480,
+      "Demographics": 1680,
+      "TimeOfDay": 960,
+      "Video": 20,
+      "Reach": 80,
+      "Floodlight": 240,
+      "Verification": 80,
+      "Changes": 6
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "360200.0 CAD vs 360200 CAD"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "360200.0 CAD vs 360200 CAD"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "CAD original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 CAD"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 CAD"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 CAD"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 CAD"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 CAD"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS20",
+    "currency": "BRL",
+    "signed_budget": "546000.0",
+    "source_rows": {
+      "Standard": 80,
+      "Creative": 160,
+      "Inventory": 467,
+      "Device": 380,
+      "Geography": 480,
+      "Demographics": 1680,
+      "TimeOfDay": 960,
+      "Video": 40,
+      "Reach": 80,
+      "Floodlight": 160,
+      "Verification": 80,
+      "Changes": 6
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "546000.0 BRL vs 546000 BRL"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "546000.0 BRL vs 546000 BRL"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "BRL original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 BRL"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 BRL"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 BRL"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 BRL"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 BRL"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS21",
+    "currency": "USD",
+    "signed_budget": "121800.0",
+    "source_rows": {
+      "Standard": 60,
+      "Creative": 80,
+      "Inventory": 240,
+      "Device": 200,
+      "Geography": 420,
+      "Demographics": 1260,
+      "TimeOfDay": 960,
+      "Video": 60,
+      "Reach": 60,
+      "Floodlight": 120,
+      "Verification": 60,
+      "Changes": 5
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "121800.0 USD vs 121800 USD"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "121800.0 USD vs 121800 USD"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "3 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "60 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "60 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "USD original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 USD"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 USD"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 USD"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 USD"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 USD"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "60 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS22",
+    "currency": "GBP",
+    "signed_budget": "132400.0",
+    "source_rows": {
+      "Standard": 120,
+      "Creative": 240,
+      "Inventory": 696,
+      "Device": 600,
+      "Geography": 840,
+      "Demographics": 2520,
+      "TimeOfDay": 1440,
+      "Video": 30,
+      "Reach": 120,
+      "Floodlight": 360,
+      "Verification": 120,
+      "Changes": 5
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "132400.0 GBP vs 132400 GBP"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "132400.0 GBP vs 132400 GBP"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "120 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "120 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "GBP original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 GBP"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 GBP"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 GBP"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 GBP"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 GBP"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS23",
+    "currency": "JPY",
+    "signed_budget": "40460000.0",
+    "source_rows": {
+      "Standard": 120,
+      "Creative": 240,
+      "Inventory": 690,
+      "Device": 600,
+      "Geography": 840,
+      "Demographics": 2520,
+      "TimeOfDay": 1440,
+      "Video": 30,
+      "Reach": 120,
+      "Floodlight": 360,
+      "Verification": 120,
+      "Changes": 5
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "40460000.0 JPY vs 40460000 JPY"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "40460000.0 JPY vs 40460000 JPY"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "120 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "120 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "JPY original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 JPY"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 JPY"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 JPY"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 JPY"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 JPY"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS24",
+    "currency": "INR",
+    "signed_budget": "5220000.0",
+    "source_rows": {
+      "Standard": 120,
+      "Creative": 210,
+      "Inventory": 570,
+      "Device": 450,
+      "Geography": 840,
+      "Demographics": 2520,
+      "TimeOfDay": 1440,
+      "Video": 90,
+      "Reach": 120,
+      "Floodlight": 240,
+      "Verification": 120,
+      "Changes": 4
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "5220000.0 INR vs 5220000 INR"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "5220000.0 INR vs 5220000 INR"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "120 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "120 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "INR original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 INR"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 INR"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 INR"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 INR"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 INR"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS25",
+    "currency": "AUD",
+    "signed_budget": "256300.0",
+    "source_rows": {
+      "Standard": 30,
+      "Creative": 70,
+      "Inventory": 210,
+      "Device": 150,
+      "Geography": 180,
+      "Demographics": 630,
+      "TimeOfDay": 480,
+      "Video": 0,
+      "Reach": 30,
+      "Floodlight": 90,
+      "Verification": 30,
+      "Changes": 5
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "256300.0 AUD vs 256300 AUD"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "256300.0 AUD vs 256300 AUD"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "3 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "30 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "30 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "AUD original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 AUD"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 AUD"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 AUD"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 AUD"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 AUD"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "30 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS26",
+    "currency": "EUR",
+    "signed_budget": "203300.0",
+    "source_rows": {
+      "Standard": 80,
+      "Creative": 160,
+      "Inventory": 460,
+      "Device": 400,
+      "Geography": 480,
+      "Demographics": 1680,
+      "TimeOfDay": 960,
+      "Video": 20,
+      "Reach": 80,
+      "Floodlight": 240,
+      "Verification": 80,
+      "Changes": 4
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "203300.0 EUR vs 203300 EUR"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "203300.0 EUR vs 203300 EUR"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "80 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "EUR original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "80 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS27",
+    "currency": "EUR",
+    "signed_budget": "71600.0",
+    "source_rows": {
+      "Standard": 120,
+      "Creative": 240,
+      "Inventory": 690,
+      "Device": 570,
+      "Geography": 720,
+      "Demographics": 2520,
+      "TimeOfDay": 1440,
+      "Video": 60,
+      "Reach": 120,
+      "Floodlight": 240,
+      "Verification": 120,
+      "Changes": 4
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "71600.0 EUR vs 71600 EUR"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "71600.0 EUR vs 71600 EUR"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "120 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "120 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "EUR original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 EUR"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS28",
+    "currency": "BRL",
+    "signed_budget": "431400.0",
+    "source_rows": {
+      "Standard": 120,
+      "Creative": 238,
+      "Inventory": 688,
+      "Device": 595,
+      "Geography": 714,
+      "Demographics": 2499,
+      "TimeOfDay": 1440,
+      "Video": 30,
+      "Reach": 120,
+      "Floodlight": 360,
+      "Verification": 120,
+      "Changes": 4
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "431400.0 BRL vs 431400 BRL"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "431400.0 BRL vs 431400 BRL"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "120 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "120 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "BRL original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": false,
+        "severity": "warning",
+        "detail": "119 report keys; 1 mismatch(es); revenue rounding tolerance 0.02% or 0.10 BRL"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": false,
+        "severity": "warning",
+        "detail": "119 report keys; 1 mismatch(es); revenue rounding tolerance 0.02% or 0.10 BRL"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": false,
+        "severity": "warning",
+        "detail": "119 report keys; 1 mismatch(es); revenue rounding tolerance 0.02% or 0.10 BRL"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": false,
+        "severity": "warning",
+        "detail": "119 report keys; 1 mismatch(es); revenue rounding tolerance 0.02% or 0.10 BRL"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": false,
+        "severity": "warning",
+        "detail": "119 report keys; 1 mismatch(es); revenue rounding tolerance 0.02% or 0.10 BRL"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "120 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 5,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS29",
+    "currency": "SGD",
+    "signed_budget": "205300.0",
+    "source_rows": {
+      "Standard": 93,
+      "Creative": 217,
+      "Inventory": 651,
+      "Device": 465,
+      "Geography": 465,
+      "Demographics": 1953,
+      "TimeOfDay": 1488,
+      "Video": 0,
+      "Reach": 93,
+      "Floodlight": 279,
+      "Verification": 93,
+      "Changes": 6
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "205300.0 SGD vs 205300 SGD"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "205300.0 SGD vs 205300 SGD"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "3 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "93 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "93 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "SGD original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "93 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 SGD"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "93 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 SGD"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "93 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 SGD"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "93 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 SGD"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "93 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 SGD"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "93 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  },
+  {
+    "dataset_id": "DS30",
+    "currency": "CAD",
+    "signed_budget": "327200.0",
+    "source_rows": {
+      "Standard": 40,
+      "Creative": 80,
+      "Inventory": 230,
+      "Device": 200,
+      "Geography": 240,
+      "Demographics": 840,
+      "TimeOfDay": 480,
+      "Video": 10,
+      "Reach": 40,
+      "Floodlight": 120,
+      "Verification": 40,
+      "Changes": 6
+    },
+    "checks": [
+      {
+        "check": "signed campaign = IO budget",
+        "passed": true,
+        "severity": "critical",
+        "detail": "327200.0 CAD vs 327200 CAD"
+      },
+      {
+        "check": "signed campaign = line budgets",
+        "passed": true,
+        "severity": "critical",
+        "detail": "327200.0 CAD vs 327200 CAD"
+      },
+      {
+        "check": "line-to-IO foreign keys",
+        "passed": true,
+        "severity": "critical",
+        "detail": "4 lines in 2 IOs"
+      },
+      {
+        "check": "standard daily grain uniqueness",
+        "passed": true,
+        "severity": "critical",
+        "detail": "40 rows; duplicates: 0"
+      },
+      {
+        "check": "source date window",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 out-of-range rows"
+      },
+      {
+        "check": "no missing daily line records",
+        "passed": true,
+        "severity": "critical",
+        "detail": "0 missing date/line keys"
+      },
+      {
+        "check": "all daily IDs belong to signed IO",
+        "passed": true,
+        "severity": "critical",
+        "detail": "40 stable IDs joined"
+      },
+      {
+        "check": "single original advertiser currency",
+        "passed": true,
+        "severity": "critical",
+        "detail": "CAD original currency"
+      },
+      {
+        "check": "Creative independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "40 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 CAD"
+      },
+      {
+        "check": "Inventory independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "40 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 CAD"
+      },
+      {
+        "check": "Device independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "40 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 CAD"
+      },
+      {
+        "check": "Geography independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "40 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 CAD"
+      },
+      {
+        "check": "Demographics independent breakdown reconciliation",
+        "passed": true,
+        "severity": "warning",
+        "detail": "40 report keys; 0 mismatch(es); revenue rounding tolerance 0.02% or 0.10 CAD"
+      },
+      {
+        "check": "main Floodlight only (secondary excluded)",
+        "passed": true,
+        "severity": "warning",
+        "detail": "40 main-activity keys; 0 mismatch(es)"
+      },
+      {
+        "check": "IO-hour report kept at IO grain",
+        "passed": true,
+        "severity": "critical",
+        "detail": "07 report NOT force-joined to line item"
+      },
+      {
+        "check": "cumulative reach kept separate",
+        "passed": true,
+        "severity": "critical",
+        "detail": "09 reach snapshots are NOT summed across days"
+      },
+      {
+        "check": "verification denominator kept independent",
+        "passed": true,
+        "severity": "critical",
+        "detail": "11 monitored population not automatically equated to served impressions"
+      }
+    ],
+    "critical_failures": 0,
+    "warnings": 0,
+    "ready_to_analyze": true,
+    "note": "Warnings describe expected report-grain or rounded-sum differences; they never trigger automatic cross-grain additions."
+  }
+]

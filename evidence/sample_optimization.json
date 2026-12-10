@@ -1,0 +1,287 @@
+{
+  "label": "PROPOSED ONLY \u00b7 NOT APPROVED OR APPLIED",
+  "recommendation": {
+    "baseline_amounts": {
+      "search": 4200000,
+      "social": 3360000,
+      "ctv": 1760000,
+      "display": 500000,
+      "audio": 180000
+    },
+    "proposed_amounts": {
+      "search": 4200000,
+      "social": 3111657,
+      "ctv": 1900000,
+      "display": 500000,
+      "audio": 288343
+    },
+    "shifts_cents": {
+      "search": 0,
+      "social": -248343,
+      "ctv": 140000,
+      "display": 0,
+      "audio": 108343
+    },
+    "locked_spent_cents": {
+      "search": 1236000,
+      "social": 652800,
+      "ctv": 814629,
+      "display": 122857,
+      "audio": 48343
+    },
+    "evidence": {
+      "search": "SYNTHETIC REPLAY: 2536 conversions on 12,360.00 spend; calculated CPA 4.87; illustrative reference CPA 6.25. Conservative 50% shrinkage used.",
+      "social": "SYNTHETIC REPLAY: 410 conversions on 6,528.00 spend; calculated CPA 15.92; illustrative reference CPA 13.89. Conservative 50% shrinkage used.",
+      "ctv": "Insufficient observations for CPA comparison; model uses prior assumption",
+      "display": "SYNTHETIC REPLAY: 18 conversions on 1,228.57 spend; calculated CPA 68.25; illustrative reference CPA 65.79. Conservative 50% shrinkage used.",
+      "audio": "Insufficient observations for CPA comparison; model uses prior assumption"
+    },
+    "observed": {
+      "channels": {
+        "search": {
+          "spend_cents": 1236000,
+          "impressions": 835136,
+          "clicks": 30954,
+          "conversions": 2536,
+          "revenue_cents": 19020000,
+          "records": 8,
+          "cpm": 14.79998,
+          "ctr": 3.70646,
+          "cpa": 4.87382,
+          "roas": 15.38835,
+          "expected_spend_cents": 1200000,
+          "delta_cents": 36000,
+          "delta_pct": 3.0
+        },
+        "social": {
+          "spend_cents": 652800,
+          "impressions": 687160,
+          "clicks": 12562,
+          "conversions": 410,
+          "revenue_cents": 3075000,
+          "records": 8,
+          "cpm": 9.49997,
+          "ctr": 1.8281,
+          "cpa": 15.92195,
+          "roas": 4.71048,
+          "expected_spend_cents": 960000,
+          "delta_cents": -307200,
+          "delta_pct": -32.0
+        },
+        "ctv": {
+          "spend_cents": 814629,
+          "impressions": 325853,
+          "clicks": 923,
+          "conversions": 8,
+          "revenue_cents": 60000,
+          "records": 8,
+          "cpm": 24.99989,
+          "ctr": 0.28326,
+          "cpa": 1018.28625,
+          "roas": 0.07365,
+          "expected_spend_cents": 502857,
+          "delta_cents": 311772,
+          "delta_pct": 62.0
+        },
+        "display": {
+          "spend_cents": 122857,
+          "impressions": 195010,
+          "clicks": 1204,
+          "conversions": 18,
+          "revenue_cents": 135000,
+          "records": 8,
+          "cpm": 6.30004,
+          "ctr": 0.6174,
+          "cpa": 68.25389,
+          "roas": 1.09884,
+          "expected_spend_cents": 142857,
+          "delta_cents": -20000,
+          "delta_pct": -14.0
+        },
+        "audio": {
+          "spend_cents": 48343,
+          "impressions": 28104,
+          "clicks": 100,
+          "conversions": 0,
+          "revenue_cents": 0,
+          "records": 8,
+          "cpm": 17.20147,
+          "ctr": 0.35582,
+          "cpa": null,
+          "roas": 0.0,
+          "expected_spend_cents": 51429,
+          "delta_cents": -3086,
+          "delta_pct": -6.0
+        }
+      },
+      "total_spent_cents": 2874629,
+      "remaining_cents": 7125371,
+      "pace_pct": 28.57,
+      "as_of": "2026-12-08",
+      "daily": [
+        {
+          "date": "2026-12-01",
+          "spend_cents": 359330,
+          "conversions": 364,
+          "impressions": 258910
+        },
+        {
+          "date": "2026-12-02",
+          "spend_cents": 359329,
+          "conversions": 365,
+          "impressions": 258908
+        },
+        {
+          "date": "2026-12-03",
+          "spend_cents": 359329,
+          "conversions": 383,
+          "impressions": 258908
+        },
+        {
+          "date": "2026-12-04",
+          "spend_cents": 359329,
+          "conversions": 353,
+          "impressions": 258908
+        },
+        {
+          "date": "2026-12-05",
+          "spend_cents": 359329,
+          "conversions": 374,
+          "impressions": 258908
+        },
+        {
+          "date": "2026-12-06",
+          "spend_cents": 359328,
+          "conversions": 388,
+          "impressions": 258907
+        },
+        {
+          "date": "2026-12-07",
+          "spend_cents": 359328,
+          "conversions": 357,
+          "impressions": 258907
+        },
+        {
+          "date": "2026-12-08",
+          "spend_cents": 359327,
+          "conversions": 388,
+          "impressions": 258907
+        }
+      ],
+      "anomalies": [
+        {
+          "channel": "ctv",
+          "delta_cents": 311772,
+          "delta_pct": 62.0,
+          "kind": "overpacing",
+          "evidence": "SYNTHETIC REPLAY spend 8,146.29 vs linear expected 5,028.57 from 8 rows through 2026-12-08"
+        },
+        {
+          "channel": "social",
+          "delta_cents": -307200,
+          "delta_pct": -32.0,
+          "kind": "underpacing",
+          "evidence": "SYNTHETIC REPLAY spend 6,528.00 vs linear expected 9,600.00 from 8 rows through 2026-12-08"
+        }
+      ],
+      "type": "SYNTHETIC REPLAY (not measured) with linear-pacing baseline",
+      "limitations": "Pacing deltas are descriptive, not proof of cause. Linear expected pacing ignores booked flights, commitments, seasonality and non-linear delivery. Revenue and conversions require consistent attribution."
+    },
+    "projection": {
+      "channels": {
+        "search": {
+          "spend_cents": 4200000,
+          "share_pct": 42.0,
+          "impressions": 2837838,
+          "clicks": 105000,
+          "conversions": 6720,
+          "cpm": 14.8,
+          "ctr": 0.037,
+          "cvr": 0.064,
+          "range_low": 5040,
+          "range_high": 8400,
+          "label": "PROJECTED \u00b7 DEMO assumptions",
+          "source": "DEMO reference: hypothetical search benchmarks"
+        },
+        "social": {
+          "spend_cents": 3111657,
+          "share_pct": 31.12,
+          "impressions": 3275428,
+          "clicks": 58958,
+          "conversions": 2240,
+          "cpm": 9.5,
+          "ctr": 0.018,
+          "cvr": 0.038,
+          "range_low": 1680,
+          "range_high": 2800,
+          "label": "PROJECTED \u00b7 DEMO assumptions",
+          "source": "DEMO reference: hypothetical social benchmarks"
+        },
+        "ctv": {
+          "spend_cents": 1900000,
+          "share_pct": 19.0,
+          "impressions": 760000,
+          "clicks": 2128,
+          "conversions": 26,
+          "cpm": 25,
+          "ctr": 0.0028,
+          "cvr": 0.012,
+          "range_low": 20,
+          "range_high": 32,
+          "label": "PROJECTED \u00b7 DEMO assumptions",
+          "source": "DEMO reference: hypothetical video benchmarks"
+        },
+        "display": {
+          "spend_cents": 500000,
+          "share_pct": 5.0,
+          "impressions": 793651,
+          "clicks": 4762,
+          "conversions": 76,
+          "cpm": 6.3,
+          "ctr": 0.006,
+          "cvr": 0.016,
+          "range_low": 57,
+          "range_high": 95,
+          "label": "PROJECTED \u00b7 DEMO assumptions",
+          "source": "DEMO reference: hypothetical display benchmarks"
+        },
+        "audio": {
+          "spend_cents": 288343,
+          "share_pct": 2.88,
+          "impressions": 167641,
+          "clicks": 587,
+          "conversions": 8,
+          "cpm": 17.2,
+          "ctr": 0.0035,
+          "cvr": 0.014,
+          "range_low": 6,
+          "range_high": 10,
+          "label": "PROJECTED \u00b7 DEMO assumptions",
+          "source": "DEMO reference: hypothetical audio benchmarks"
+        }
+      },
+      "total": {
+        "spend_cents": 10000000,
+        "impressions": 7834558,
+        "clicks": 171435,
+        "conversions": 9070
+      },
+      "label": "PROJECTED \u00b7 illustrative, not a guarantee",
+      "assumptions": "Hypothetical CPM, click-through and conversion rates; simple uncertainty band \u00b125% is a scenario sensitivity range, NOT a statistically estimated confidence interval. Attribution and overlap are not modeled.",
+      "objective": "conversions"
+    },
+    "status": "pending_review",
+    "reason": "Reallocate ONLY remaining budget using a bounded efficiency adjustment; approval affects a simulated plan, never a live ad platform.",
+    "limitations": "Illustrative optimization based on synthetic or supplied measures; without randomized tests it cannot establish incremental lift. Does not alter already-spent funds or booked inventory.",
+    "method": "Deterministic diminishing-returns heuristic optimized for hypothetical conversions weights; not a proof of globally optimal business outcomes",
+    "id": "cf74b474-e138-4146-8d40-b035380dbbea",
+    "author": "demo-planner",
+    "created_at": "2026-12-09T13:12:59+00:00",
+    "base_plan_version": 1,
+    "created_revision": 4,
+    "decision": null,
+    "reviewer": null,
+    "review_reason": null,
+    "reviewed_at": null
+  }
+}

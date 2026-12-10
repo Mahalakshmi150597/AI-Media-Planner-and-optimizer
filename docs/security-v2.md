@@ -1,0 +1,9 @@
+# Security and governance overview
+
+**Verified local controls:** no remote advertiser mutation integrations, immutable input bundle excluding evaluator key, strict foreign-key and date validation, bounded data display, intentional no secret/client credential sharing, source evidence checks, server-side role gates, workspace document scoping, four-eyes review, revision conflict checks, simulation-only apply, ZIP path/traversal/symlink/size/ratio safeguards; application served on loopback in local mode. Security-related unit/API tests included.
+
+**Important qualifications:** Chromium test bridge and local unit tests are not a penetration test. Do not use test persona switching for internet-accessible deployments. The AWS Cognito JWT authorizer and IAM template have not been verified in a real account. The supplied fictional dataset is not an authorization to expose any future real advertiser information. App-wide resource quotas, WAF configuration, DAST/SAST, dependency/OS vulnerability audit, backup restore rehearsal, object-level abuse/rate tests and multi-tenant red-team validation are required for production.
+
+**Model security:** Bedrock may explain only a JSON allowlist of observed metrics and limited normalized drivers; model output is a visible untrusted draft, never a policy decision or platform write. Prompts explicitly treat retrieved values as data; deterministic validation and human review remain the authority. When no model is configured, an honest rule-based explanation is presented.
+
+**Deployment NO-GO gates:** unresolved critical/high vulnerabilities; missing JWT verification, source data authorization, audit evidence or independent approval; any live advertiser write by default; unverified cloud budget controls; P0 workflow failure. Obtain organization security, data-owner and AWS spending approval before switching beyond synthetic staging.

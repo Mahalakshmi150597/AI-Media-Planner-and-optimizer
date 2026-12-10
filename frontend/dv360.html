@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"/>
+ <meta name="viewport" content="width=device-width, initial-scale=1"/>
+ <meta name="theme-color" content="#101d32"/>
+ <title>MediaPilot 2.0 — DV360 Flight Intelligence</title>
+ <link rel="stylesheet" href="/assets/dv360.css"/>
+ <script src="/assets/dv360.js" defer></script>
+</head>
+<body>
+ <div class="shell">
+  <aside class="sidebar">
+   <div class="logo"><span class="logomark">✦</span><div><b>MediaPilot<span class="v2">2.0</span></b><small>FLIGHT INTELLIGENCE</small></div></div>
+   <div class="sidebar-section">WORKSPACE</div>
+   <nav id="navigation" aria-label="Main navigation">
+    <button class="navitem active" data-tab="portfolio"><span class="navicon">▦</span> Portfolio <span class="navbubble">30</span></button>
+    <button class="navitem" data-tab="cockpit"><span class="navicon">◫</span> Flight cockpit</button>
+    <button class="navitem" data-tab="explorer"><span class="navicon">◎</span> Line explorer</button>
+    <button class="navitem" data-tab="decisions"><span class="navicon">⇄</span> Decision room</button>
+    <button class="navitem" data-tab="landing"><span class="navicon">◉</span> Landing & EOC</button>
+    <button class="navitem" data-tab="sources"><span class="navicon">▤</span> Evidence library</button>
+   </nav>
+   <div class="sidebar-section">PLANNING</div>
+   <a class="navitem navlink" href="/"> <span class="navicon">▧</span> Cross-platform planner <span class="outarrow">↗</span></a>
+   <div class="sidebar-bottom"><div class="secure-dot"><span></span> No live advertising writes</div><p>Organiser-provided synthetic DV360 campaigns. Analysis and changes are simulated.</p><div class="sidebar-version">NXT24 2026 · CH031</div></div>
+  </aside>
+  <div class="main">
+   <header class="topbar">
+    <div class="top-left"><span class="crumb">WORKSPACE</span><span class="slash">/</span><strong id="crumbCurrent">Portfolio</strong></div>
+    <div class="top-right"><span class="synthetic">SYNTHETIC DATA</span><div id="rolePanel"><label for="roleSelect">Persona</label><select id="roleSelect" aria-label="Switch local demo persona"><option value="planner">Planner</option><option value="campaign_manager">Campaign Manager</option><option value="media_director">Media Director</option><option value="ad_ops_lead">Ad Ops Lead</option><option value="client_lead">Client Lead</option><option value="auditor">Auditor</option></select></div><div class="avatar" aria-hidden="true">MP</div></div>
+   </header>
+   <main id="page" tabindex="-1"><div class="loading-view"><div class="spinner"></div><p>Connecting to campaign intelligence…</p></div></main>
+  </div>
+ </div>
+ <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

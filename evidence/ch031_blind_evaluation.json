@@ -1,0 +1,164 @@
+{
+  "holdout_records": 2357,
+  "metrics": {
+    "quadrant_correct": {
+      "correct": 2357,
+      "total": 2357,
+      "accuracy": 1.0
+    },
+    "pace_correct": {
+      "correct": 2357,
+      "total": 2357,
+      "accuracy": 1.0
+    },
+    "kpi_correct": {
+      "correct": 2357,
+      "total": 2357,
+      "accuracy": 1.0
+    },
+    "viewability_flag_correct": {
+      "correct": 2357,
+      "total": 2357,
+      "accuracy": 1.0
+    },
+    "ivt_flag_correct": {
+      "correct": 2355,
+      "total": 2357,
+      "accuracy": 0.99915
+    },
+    "brand_flag_correct": {
+      "correct": 2355,
+      "total": 2357,
+      "accuracy": 0.99915
+    },
+    "data_quality_flag_correct": {
+      "correct": 2356,
+      "total": 2357,
+      "accuracy": 0.99958
+    }
+  },
+  "sample_mismatches": [],
+  "per_dataset": {
+    "DS01": {
+      "quadrant_correct": 40,
+      "total": 40
+    },
+    "DS02": {
+      "quadrant_correct": 80,
+      "total": 80
+    },
+    "DS03": {
+      "quadrant_correct": 80,
+      "total": 80
+    },
+    "DS04": {
+      "quadrant_correct": 30,
+      "total": 30
+    },
+    "DS05": {
+      "quadrant_correct": 120,
+      "total": 120
+    },
+    "DS06": {
+      "quadrant_correct": 80,
+      "total": 80
+    },
+    "DS07": {
+      "quadrant_correct": 80,
+      "total": 80
+    },
+    "DS08": {
+      "quadrant_correct": 30,
+      "total": 30
+    },
+    "DS09": {
+      "quadrant_correct": 124,
+      "total": 124
+    },
+    "DS10": {
+      "quadrant_correct": 60,
+      "total": 60
+    },
+    "DS11": {
+      "quadrant_correct": 80,
+      "total": 80
+    },
+    "DS12": {
+      "quadrant_correct": 60,
+      "total": 60
+    },
+    "DS13": {
+      "quadrant_correct": 120,
+      "total": 120
+    },
+    "DS14": {
+      "quadrant_correct": 30,
+      "total": 30
+    },
+    "DS15": {
+      "quadrant_correct": 80,
+      "total": 80
+    },
+    "DS16": {
+      "quadrant_correct": 60,
+      "total": 60
+    },
+    "DS17": {
+      "quadrant_correct": 80,
+      "total": 80
+    },
+    "DS18": {
+      "quadrant_correct": 60,
+      "total": 60
+    },
+    "DS19": {
+      "quadrant_correct": 80,
+      "total": 80
+    },
+    "DS20": {
+      "quadrant_correct": 80,
+      "total": 80
+    },
+    "DS21": {
+      "quadrant_correct": 60,
+      "total": 60
+    },
+    "DS22": {
+      "quadrant_correct": 120,
+      "total": 120
+    },
+    "DS23": {
+      "quadrant_correct": 120,
+      "total": 120
+    },
+    "DS24": {
+      "quadrant_correct": 120,
+      "total": 120
+    },
+    "DS25": {
+      "quadrant_correct": 30,
+      "total": 30
+    },
+    "DS26": {
+      "quadrant_correct": 80,
+      "total": 80
+    },
+    "DS27": {
+      "quadrant_correct": 120,
+      "total": 120
+    },
+    "DS28": {
+      "quadrant_correct": 120,
+      "total": 120
+    },
+    "DS29": {
+      "quadrant_correct": 93,
+      "total": 93
+    },
+    "DS30": {
+      "quadrant_correct": 40,
+      "total": 40
+    }
+  },
+  "honesty": "Evaluation labels were loaded only by this separate script; never by the runtime API."
+}
